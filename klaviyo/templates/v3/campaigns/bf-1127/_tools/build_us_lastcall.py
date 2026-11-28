@@ -24,7 +24,7 @@ ul = f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" sty
 body = (p(f'Hey {FIRST},') +
     p('Last note from me on this one.') +
     p('At midnight ET tonight, the 12-piece set goes back to $649. Until then it&rsquo;s still $499, already applied.') +
-    p('That&rsquo;s 3 pans, 3 pots and 6 lids. About $83 a piece, lids included, and the only way to get our hammered titanium pots.') +
+    p('That&rsquo;s 3 pans, 3 pots and 6 lids. About $83 per pan or pot, with the lids thrown in, and the only way to get our hammered titanium pots.') +
     p(f'&#128073; {a("Get my 12-piece set for $499", L(SET, "button"))}', pad='4px 0 4px 0') +
     p('Already applied. Not showing? Use code BF499 at checkout. Free shipping. 30-day returns. 100,000+ happy customers.', 14, 21, MUTED, '0 0 18px 0') +
     signoff() +
