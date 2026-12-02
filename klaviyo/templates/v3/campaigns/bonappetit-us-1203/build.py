@@ -1,5 +1,5 @@
 """US 'As seen in Bon Appétit' tekstbrief (dec 2026), naar INTL-mail 26 nov (SgEp5D). Geen korting (sale voorbij).
-Vaste header/footer, tekst van Benjamin, daaronder alleen de Bon Appétit-afbeelding. Gebruik: python3 -I build.py"""
+Pure tekstbrief zonder header/footer (Floris 2 dec), alleen minimale afmeldregel, tekst van Benjamin, daaronder alleen de Bon Appétit-afbeelding. Gebruik: python3 -I build.py"""
 import os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HERE, '..', 'bf-1127', '_tools', 'build.py')
@@ -27,9 +27,19 @@ body = row(
     signoff() +
     p(f'P.S. Every order ships free, and you have 30 days to return it unused. {a("Read the lab report", L("/pages/third-party-testing", "ps"))}.', 15, 23, MUTED, '18px 0 0 0'),
     pad='32px 40px 24px 40px') + row(
-    f'<a href="{L(COOK, "image")}"><img src="{HERO}" width="520" alt="As seen in Bon Appétit, the Holiday 2026 issue: &ldquo;This holiday, cook with the best.&rdquo;" '
-    f'style="display:block;width:100%;max-width:520px;height:auto;border:0;"></a>', pad='0 40px 36px 40px')
-h = shell('As seen in Bon Appétit', 'What they wrote about our pans, and why it matters to me.', body)
+    f'<a href="{L(COOK, "image")}"><img src="{HERO}" width="560" alt="As seen in Bon Appétit, the Holiday 2026 issue: &ldquo;This holiday, cook with the best.&rdquo;" '
+    f'style="display:block;width:100%;max-width:560px;height:auto;border:0;margin:20px 0 8px 0;"></a>', pad='0 40px 36px 40px')
+foot = p('Siraats Kitchen &middot; {{ organization.full_address }}<br><a href="{% unsubscribe_link %}" style="color:#6B6660;">Unsubscribe</a> &middot; <a href="{% manage_preferences_link %}" style="color:#6B6660;">Preferences</a>', 12, 18, MUTED, '8px 0 0 0')
+PRE = 'What they wrote about our pans, and why it matters to me.' + '&#847;&zwnj;&nbsp;' * 60
+inner = re.sub(r'</?tr>|<td[^>]*>|</td>', '', body)
+h = f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>As seen in Bon App&eacute;tit</title></head>
+<body style="margin:0;padding:0;background:#FFFFFF;">
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;color:transparent;">{PRE}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF"><tr><td align="center" style="padding:0;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;"><tr><td style="padding:24px 20px 32px 20px;">
+{inner}{foot}
+</td></tr></table></td></tr></table></body></html>"""
 assert '—' not in h and 'BONAPPETIT10' not in h
 open(os.path.join(HERE, 'us.html'), 'w').write(h)
 pv = h.replace(FIRST, 'Sarah'); pv = re.sub(r'\{%.*?%\}', '#', pv); pv = re.sub(r'\{\{.*?\}\}', '', pv)
