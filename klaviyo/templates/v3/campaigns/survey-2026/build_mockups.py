@@ -7,11 +7,9 @@ src = open(B).read().split("def product_block")[0]
 g = {'__file__': B}; exec(src, g)
 p, row, signoff, shell, FIRST = g['p'], g['row'], g['signoff'], g['shell'], g['FIRST']
 INK, MUTED, LINE, RED, PANEL, SERIF, SANS = (g[k] for k in ('INK','MUTED','LINE','RED','PANEL','SERIF','SANS'))
-OPTS = [('Wood fiber cutting board', 'Light, knife-friendly, dishwasher safe.'),
-        ('Stainless steel lunch box', 'With a glass lid. No plastic touching your food.'),
-        ('Pasta pot with strainer insert', 'Lift, drain, done. No colander needed.'),
-        ('Titanium griddle', 'For pancakes, smash burgers and a full breakfast.'),
-        ('Saucepan, sold on its own', 'The one from the 12-piece set, without the set.'),
+OPTS = [('Titanium griddle', 'For pancakes, smash burgers and a full breakfast.'),
+        ('Pasta / saucier pan', 'Deep, rounded sides. Pasta, sauces and risotto in one pan.'),
+        ('Bakeware', 'Sheet pans and baking dishes for the oven.'),
         ('Something else', 'Tell me what you would want.')]
 def h(t, size=34):
     return f'<div class="h2" style="font-family:{SERIF};font-size:{size}px;line-height:{size+4}px;color:{INK};padding:0 0 14px 0;">{t}</div>'
@@ -36,7 +34,7 @@ def card(n, d):
             f'<div style="font-family:{SANS};font-size:14px;line-height:20px;color:{MUTED};padding:0 0 14px 0;">{d}</div>'
             f'<div style="font-family:{SANS};font-size:12px;letter-spacing:1.2px;font-weight:700;color:{RED};">VOTE FOR THIS &rarr;</div></td></tr></table></td>')
 grid = '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">' + ''.join(
-    '<tr>' + card(*OPTS[i]) + card(*OPTS[i+1]) + '</tr>' for i in range(0, 6, 2)) + '</table>'
+    '<tr>' + card(*OPTS[i]) + card(*OPTS[i+1]) + '</tr>' for i in range(0, len(OPTS), 2)) + '</table>'
 bodyB = (row(h('You pick what we make next.', 36) + intro + p('<b>Tap the one you would want first:</b>', pad='8px 0 6px 0'), pad='32px 40px 4px 40px') +
          row(grid, pad='0 34px 8px 34px') + row(outro, pad='18px 40px 36px 40px'))
 # C
@@ -44,10 +42,10 @@ bodyC = row(p(f'Hey {FIRST},') +
     p('Quick question, and I would really like your answer.') +
     p('We are deciding what to make next. Which of these would you want first? Just hit reply with the number.') +
     ''.join(p(f'<b>{i+1}.</b> {n}', pad='0 0 6px 0') for i, (n, _) in enumerate(OPTS)) +
-    p('If it is number 6, tell me what you have in mind. I read every reply myself.', pad='14px 0 14px 0') +
+    p('If it is number 4, tell me what you have in mind. I read every reply myself.', pad='14px 0 14px 0') +
     p('Thank you for cooking with us this year.') + signoff(), pad='32px 40px 36px 40px')
 out = {'A-brief-stemknoppen': ('Which one should we make next?', 'One tap. Help me pick what Siraat makes in 2027.', bodyA),
-       'B-kaartengrid': ('You pick what we make next', 'Six ideas, one vote. Tell me which one you want first.', bodyB),
+       'B-kaartengrid': ('You pick what we make next', 'Four options, one vote. Tell me which one you want first.', bodyB),
        'C-platte-brief-reply': ('Quick question from Benjamin', 'Hit reply with one number. I read every answer.', bodyC)}
 for k, (t, pre, body) in out.items():
     html = shell(t, pre, body)
