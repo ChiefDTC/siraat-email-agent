@@ -1,0 +1,22 @@
+{
+ "sc1-rewarded": {
+  "id": "Skm38v",
+  "name": "Store credit v2 \u00b7 A1 Rewarded"
+ },
+ "sc2-unused": {
+  "id": "U49EhA",
+  "name": "Store credit v2 \u00b7 A2 Still unused"
+ },
+ "sc3-expiring": {
+  "id": "Ry5tP6",
+  "name": "Store credit v2 \u00b7 B1 Expiring 7 days"
+ },
+ "sc4-lastcall": {
+  "id": "WL6BDK",
+  "name": "Store credit v2 \u00b7 B2 Last call"
+ },
+ "sc5-scheduled": {
+  "id": "RQzv49",
+  "name": "Store credit v2 \u00b7 C1 Scheduled"
+ }
+}
