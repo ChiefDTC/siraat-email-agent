@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="light only" name="color-scheme"/><title>Last call on your credit</title>
+<style>@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap");
+body {
+    margin: 0;
+    padding: 0;
+    background: #FFF;
+    -webkit-text-size-adjust: 100%
+    }
+table {
+    border-collapse: collapse
+    }
+img {
+    border: 0;
+    display: block
+    }
+a {
+    color: #AC3B19
+    }
+@media only screen and (max-width: 620px) {
+    .w {
+        width: 100% !important
+        }
+    .pad {
+        padding-left: 22px !important;
+        padding-right: 22px !important
+        }
+    .h2 {
+        font-size: 32px !important;
+        line-height: 36px !important
+        }
+    .amt {
+        font-size: 52px !important;
+        line-height: 56px !important
+        }
+    .btnw {
+        width: 100% !important
+        }
+    .navhide {
+        display: none !important
+        }
+    }</style></head>
+<body style="margin:0;padding:0;background:#FFFFFF;"><div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">Your store credit expires in 2 days.</div>
+<table bgcolor="#FFFFFF" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr><td align="center" style="padding:8px 0 32px 0;">
+<table bgcolor="#F8F7F2" border="0" cellpadding="0" cellspacing="0" class="w" role="presentation" style="width:100%;max-width:600px;background:#F8F7F2;" width="600">
+<tr><td class="pad" style="padding:18px 36px;border-bottom:1px solid #ECE7DD;"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tr><td valign="middle"><a href="https://siraatskitchen.com/?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-logo"><img alt="Siraat" src="https://cdn.klaviyomail.com/company/TdtTzz/images/68a06000-e2d3-4858-86cb-92587411d958.png" style="width:150px;height:auto;" width="150"/></a></td>
+<td align="right" class="navhide" style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:1.5px;font-weight:600;" valign="middle"><a href="https://siraatskitchen.com/collections/pans?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-nav-pans" style="color:#282828;text-decoration:none;">COOKWARE</a>   <a href="https://siraatskitchen.com/collections/bundles?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-nav-sets" style="color:#282828;text-decoration:none;">SETS</a>   <a href="https://siraatskitchen.com/account?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-nav-account" style="color:#AC3B19;text-decoration:none;">MY CREDIT</a></td></tr></table></td></tr>
+<tr><td class="pad" style="padding:34px 44px 6px 44px;text-align:center;"><div style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;font-weight:600;color:#AC3B19;">LAST CALL</div>
+<div class="h2" style="font-family:'Instrument Serif','Times New Roman',serif;font-style:italic;font-size:40px;line-height:44px;color:#282828;padding-top:8px;">2 days. Then it's gone.</div></td></tr>
+<tr><td class="pad" style="padding:22px 44px 4px 44px;"><table bgcolor="#282828" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#282828;" width="100%"><tr><td align="center" style="padding:26px 20px 24px 20px;">
+<div style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:2.5px;font-weight:600;color:#FFB800;">YOUR STORE CREDIT</div>
+<div class="amt" style="font-family:'Instrument Serif','Times New Roman',serif;font-size:64px;line-height:68px;color:#FFFFFF;padding-top:6px;">{{ person|lookup:'Redeemly Formatted Balance'|default:'Your credit' }}</div>
+<div style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#BDB8B0;padding-top:6px;">Expires {{ event.expiresAt|format_date_string|date:'F j' }}.</div></td></tr></table></td></tr>
+<tr><td class="pad" style="padding:24px 44px 4px 44px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;color:#282828;">Hi {{ first_name|default:'there' }},<br/><br/>Last reminder. Your store credit expires on <b>{{ event.expiresAt|format_date_string|date:'F j' }}</b>. After that we can't bring it back.<br/><br/><a href="https://siraatskitchen.com/collections/pans?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-body-pan" style="color:#AC3B19;font-weight:600;">Pans</a>. <a href="https://siraatskitchen.com/products/stainless-steel-lid?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-body-lid" style="color:#AC3B19;font-weight:600;">Lids</a>. <a href="https://siraatskitchen.com/collections/accessories?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-body-acc" style="color:#AC3B19;font-weight:600;">Accessories</a>. <a href="https://siraatskitchen.com/collections/bundles?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-body-gift" style="color:#AC3B19;font-weight:600;">Gift sets</a>. Two minutes, and it's spent.</td></tr>
+<tr><td align="center" class="pad" style="padding:22px 44px 4px 44px;"><table border="0" cellpadding="0" cellspacing="0" class="btnw" role="presentation" style="width:100%;max-width:340px;" width="340"><tr><td align="center" bgcolor="#AC3B19" style="background:#AC3B19;border-radius:3px;"><a href="https://siraatskitchen.com/account?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-btn" style="display:block;padding:19px 20px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:18px;font-weight:600;letter-spacing:1.5px;color:#FFFFFF;text-decoration:none;text-transform:uppercase;">Use my credit now →</a></td></tr></table></td></tr>
+<tr><td align="center" style="padding:10px 44px 0 44px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#727272;">Sign in with this email address to see your credit at checkout.</td></tr>
+<tr><td class="pad" style="padding:26px 44px 4px 44px;"><table bgcolor="#FFFFFF" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF;border:1px solid #ECE7DD;" width="100%">
+<tr><td style="padding:16px 20px 4px 20px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:2px;font-weight:600;color:#AC3B19;">HOW TO USE IT</td></tr>
+<tr><td style="padding:8px 20px 4px 20px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#282828;"><b>1.</b> <a href="https://siraatskitchen.com/account?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-step-signin" style="color:#AC3B19;font-weight:600;">Sign in</a> with this email address. That is where your credit lives.</td></tr>
+<tr><td style="padding:4px 20px 4px 20px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#282828;"><b>2.</b> Pick what you want. <a href="https://siraatskitchen.com/collections/pans?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-step-pans" style="color:#AC3B19;font-weight:600;">Pans</a>, <a href="https://siraatskitchen.com/collections/bundles?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-step-sets" style="color:#AC3B19;font-weight:600;">sets</a>, <a href="https://siraatskitchen.com/products/stainless-steel-lid?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-step-lids" style="color:#AC3B19;font-weight:600;">lids</a>, <a href="https://siraatskitchen.com/collections/accessories?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-step-acc" style="color:#AC3B19;font-weight:600;">accessories</a>.</td></tr>
+<tr><td style="padding:4px 20px 16px 20px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#282828;"><b>3.</b> Your credit shows up at checkout. Apply it and pay less. Works on top of your discount codes.</td></tr>
+</table></td></tr>
+<tr><td class="pad" style="padding:24px 44px 28px 44px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#282828;">Credit not showing? Reply to this email and we sort it out.<br/><br/>Benjamin<br/><span style="color:#727272;">Founder, Siraat's Kitchen</span><br/><br/><span style="color:#727272;">P.S. This is the last email about it. <a href="https://siraatskitchen.com/account?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-ps" style="color:#AC3B19;font-weight:600;">Your balance is here</a>.</span></td></tr>
+<tr><td bgcolor="#282828" class="pad" style="padding:34px 40px 28px 40px;background-color:#282828;">
+<a href="https://siraatskitchen.com/?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-ft-logo"><img alt="Siraat" src="https://cdn.klaviyomail.com/company/TdtTzz/images/c8e347f7-34c0-42d9-8ddc-32949f48155e.png" style="width:170px;height:auto;" width="170"/></a>
+<div style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:2px;font-weight:600;color:#BDB8B0;padding-top:12px;">NON-TOXIC COOKWARE · BUILT FOR LIFE</div>
+<div style="padding-top:20px;font-family:Inter,Arial,Helvetica,sans-serif;font-size:14px;letter-spacing:2px;font-weight:600;line-height:34px;"><a href="https://siraatskitchen.com/collections/pans?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-ft-pans" style="color:#F2F2F2;text-decoration:none;">TITANIUM COOKWARE →</a><br/><a href="https://siraatskitchen.com/collections/bundles?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-ft-sets" style="color:#F2F2F2;text-decoration:none;">BUNDLES &amp; SETS →</a><br/><a href="https://siraatskitchen.com/collections/accessories?utm_source=klaviyo&amp;utm_medium=email&amp;utm_campaign=store-credit&amp;utm_content=b2-ft-acc" style="color:#F2F2F2;text-decoration:none;">ACCESSORIES →</a></div>
+<div style="font-family:Inter,Arial,Helvetica,sans-serif;font-size:12px;line-height:19px;color:#BDB8B0;text-align:center;padding-top:22px;">Free shipping on all orders · 30-day returns · 75-year warranty<br/><br/><a href="{% unsubscribe_link %}" style="color:#BDB8B0;">Unsubscribe</a> | <a href="{% manage_preferences_link %}" style="color:#BDB8B0;">Manage preferences</a><br/>{{ organization.name }} · {{ organization.full_address }}</div>
+</td></tr></table></td></tr></table></body></html>
