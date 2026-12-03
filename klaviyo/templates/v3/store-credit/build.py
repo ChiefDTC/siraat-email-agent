@@ -1,4 +1,4 @@
-"""Redeemly store credit v2 (3 dec 2026): herontwerp van Ali's vijf drafts (R2ZsJs, Vaf22D, SGM5K2, RZ8LLZ, TCi9AG).
+"""Redeemly store credit v2 (3 dec 2026, holidaybeelden Floris): herontwerp van Ali's vijf drafts (R2ZsJs, Vaf22D, SGM5K2, RZ8LLZ, TCi9AG).
 Zelfde doel, timing, links en Klaviyo-variabelen; nieuwe opmaak met beeldhero (bestaand merkbeeld als achtergrond,
 VML voor Outlook, donkere fallback), vaste header/footer uit partials, productrij (deksel / tweede pan / set).
 Copy-fixes: geen "money back" (het is tegoed, geen geld), ondertekening Benjamin / Founder, Siraat,
@@ -34,11 +34,12 @@ ACCOUNT, PANS, SETS, ACC = '/account', '/collections/pans', '/collections/bundle
 LID, DEEP, SET6 = '/products/stainless-steel-lid', '/products/titanium-hammered-deep-pan-pro', '/products/titanium-hammered-pan-set-with-lids-6-pcs'
 
 CDN = 'https://cdn.shopify.com/s/files/1/0907/0877/1156/files/'
-def hero_img(n): return f'{CDN}siraat-collection-exclusive-{n}-desktop.jpg?width=1600&amp;format=pjpg'
+def hero_img(n): return f'{CDN}siraat-holiday-{n}.webp?width=1600&amp;format=pjpg'  # holidaybeelden Floris (Shopify Files, 3 dec)
 TILE = {  # echte productfoto's van de productpagina's (Shopify), 400x400 voor ~176 px weergave
     'lid': CDN + 'Regular_Hammered_Panttern_Pan_with_lid_02_e1b2d9bb-75a9-41ee-ae7a-f88f008157e1.jpg?width=400&amp;height=400&amp;crop=center&amp;format=pjpg',
-    'deep': CDN + 'DeepHammeredPan.webp?width=400&amp;height=400&amp;crop=center&amp;format=pjpg',
-    'set6': CDN + '6pcscookwareset.webp?width=400&amp;height=400&amp;crop=center&amp;format=pjpg',
+    # deksel: geen holidayversie in Shopify Files, dus de gewone productfoto
+    'deep': CDN + 'siraat-holiday-product-hammered-deep-pan-pro.webp?width=400&amp;height=400&amp;crop=center&amp;format=pjpg',
+    'set6': CDN + 'siraat-holiday-08-tile-cookware-sets.webp?width=400&amp;height=400&amp;crop=center&amp;format=pjpg',  # dichtstbijzijnde: pannenset, geen exacte 6-delige
 }
 
 CSS = f'''@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;600&display=swap");
@@ -99,7 +100,7 @@ def hero(img, pos, eyebrow, amount, small, line, pill, cta, cta_href, note):
              '</td></tr></table>')
     return (f'<tr><td class="hero" align="center" valign="middle" background="{img}" bgcolor="{DARK}" '
             f'style="background-color:{DARK};background-image:url(\'{img}\');'
-            f'background-image:linear-gradient(180deg,rgba(12,11,10,.50) 0%,rgba(12,11,10,.62) 55%,rgba(12,11,10,.80) 100%),url(\'{img}\');'
+            f'background-image:linear-gradient(180deg,rgba(12,8,8,.58) 0%,rgba(12,8,8,.66) 55%,rgba(12,8,8,.82) 100%),url(\'{img}\');'
             f'background-size:cover;background-position:{pos};background-repeat:no-repeat;">'
             f'<!--[if gte mso 9]><v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:600px;height:{H}px;">'
             f'<v:fill type="frame" src="{img}" color="{DARK}" /><v:textbox inset="0,0,0,0"><![endif]-->'
@@ -153,7 +154,7 @@ SIGNIN_NOTE = 'Sign in with this email address to see it at checkout.'
 # ------------------------------------------------------------ A1 rewarded (+2 uur)
 def sc1():
     m = 'a1'
-    b = hero(hero_img('08-vault'), '50% 45%', 'You&rsquo;ve got store credit', AMT, False, 'is yours to spend',
+    b = hero(hero_img('05-pan-case-hero-desktop'), '88% 50%', 'You&rsquo;ve got store credit', AMT, False, 'is yours to spend',
              f'Valid until {EXP}', 'Use my credit', u(ACCOUNT, m, 'hero-btn'), SIGNIN_NOTE)
     b += letter([f'Thank you for your order. It earned you <b>{AMT} in store credit</b>, and it&rsquo;s already in your account. No code, nothing to copy.',
                  f'Sign in with this email address and your credit is there at checkout. Put it toward {a("a lid that fits", u(LID, m, "body-lid"))}, '
@@ -167,7 +168,7 @@ def sc1():
 # ------------------------------------------------------------ A2 still unused (+4 dagen)
 def sc2():
     m = 'a2'
-    b = hero(hero_img('03-velvet-trunk'), '78% 50%', 'Still in your account', BAL, True, 'unused, and ready at checkout',
+    b = hero(hero_img('04-bundles-banner-desktop'), '68% 50%', 'Still in your account', BAL, True, 'unused, and ready at checkout',
              '', 'Spend my credit', u(ACCOUNT, m, 'hero-btn'), SIGNIN_NOTE)
     b += letter(['Quick one. Your store credit is still sitting in your account, unused.',
                  f'{a("Add a second pan", u(PANS, m, "body-pan"))}, {a("grab the lid", u(LID, m, "body-lid"))}, '
@@ -182,7 +183,7 @@ def sc2():
 # ------------------------------------------------------------ B1 expiring (7 dagen over)
 def sc3():
     m = 'b1'
-    b = hero(hero_img('04-pan-tower'), '72% 50%', f'{DAYS} days left', AMT, False, 'in store credit, still unused',
+    b = hero(hero_img('02-home-hero-smoke-desktop'), '62% 50%', f'{DAYS} days left', AMT, False, 'in store credit, still unused',
              f'Expires {EXP}', 'Use it before it expires', u(ACCOUNT, m, 'hero-btn'), SIGNIN_NOTE)
     b += letter([f'Heads up. Your <b>{AMT} in store credit</b> expires on {EXP}. After that it&rsquo;s gone.',
                  f'Plenty of time to use it well. {a("Pick a pan", u(PANS, m, "body-pan"))}, {a("add a lid", u(LID, m, "body-lid"))}, '
@@ -196,7 +197,7 @@ def sc3():
 # ------------------------------------------------------------ B2 last call (2 dagen over)
 def sc4():
     m = 'b2'
-    b = hero(hero_img('07-stage-reveal'), '70% 55%', 'Last call &middot; 2 days left', BAL, True, 'expires on ' + EXP,
+    b = hero(hero_img('chestnuts-pan-fireplace-16x9'), '80% 50%', 'Last call &middot; 2 days left', BAL, True, 'expires on ' + EXP,
              '', 'Use my credit now', u(ACCOUNT, m, 'hero-btn'), SIGNIN_NOTE)
     b += letter([f'Last reminder. Your store credit expires on <b>{EXP}</b>. After that we can&rsquo;t bring it back.',
                  f'{a("Pans", u(PANS, m, "body-pan"))}. {a("Lids", u(LID, m, "body-lid"))}. {a("Accessories", u(ACC, m, "body-acc"))}. '
@@ -210,7 +211,7 @@ def sc4():
 # ------------------------------------------------------------ C1 scheduled
 def sc5():
     m = 'c1'
-    b = hero(hero_img('10-levitating-pan'), '60% 50%', 'Store credit on its way', AMT, False, 'lands in your account soon',
+    b = hero(hero_img('set-garland-shelf-kitchen-16x9'), '82% 50%', 'Store credit on its way', AMT, False, 'lands in your account soon',
              f'Available from {SCHED}', 'Browse the shop', u(PANS, m, 'hero-btn'), 'No code needed. It&rsquo;s tied to this email address.')
     b += letter([f'Your order earned you <b>{AMT} in store credit</b>. It unlocks on {SCHED}, and we&rsquo;ll email you the moment it&rsquo;s ready.',
                  f'Meanwhile, start your list: {a("pans", u(PANS, m, "body-pan"))}, {a("lids", u(LID, m, "body-lid"))}, {a("accessories", u(ACC, m, "body-acc"))}.'],
