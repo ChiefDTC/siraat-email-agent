@@ -7,6 +7,9 @@ src = open(B).read().split("def product_block")[0]
 g = {'__file__': B}; exec(src, g)
 p, row, signoff, shell, FIRST, btn, topbar, a = (g[k] for k in ('p','row','signoff','shell','FIRST','btn','topbar','a'))
 INK, MUTED, LINE, RED, PANEL, SERIF, SANS = (g[k] for k in ('INK','MUTED','LINE','RED','PANEL','SERIF','SANS'))
+_btn = btn
+def btn(label, href):  # ronde knop (pill), Floris 4 dec
+    return _btn(label, href).replace('border-radius:4px;', 'border-radius:999px;').replace('style="display:block;', 'style="display:block;border-radius:999px;')
 SITE = 'https://siraatskitchen.com'
 def L(path, content): return f'{SITE}{path}{"&" if "?" in path else "?"}utm_source=klaviyo&utm_medium=email&utm_campaign=holiday-1204&utm_content={content}'
 def IMG(kind, name, w=600): return f'https://cdn.shopify.com/s/files/1/0907/0877/1156/{kind}/{name}?width={w}&format=pjpg'
