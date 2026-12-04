@@ -25,7 +25,7 @@ def kicker(t, align='left'):
     return f'<div style="font-family:{SANS};font-size:12px;letter-spacing:2px;font-weight:700;color:{RED};padding:0 0 10px 0;text-align:{align};">{t}</div>'
 def hero(src, href, alt):
     return f'<a href="{href}"><img src="{src}" width="600" alt="{alt}" style="display:block;width:100%;max-width:600px;height:auto;border:0;"></a>'
-HERO_A = 'A-hero.jpg'  # tekst in beeld; voor Klaviyo eerst uploaden en URL hier zetten
+HERO_A = 'https://cdn.klaviyomail.com/company/TdtTzz/images/68d5197c-06e1-4562-ae5a-dbf613c8159d.jpeg'  # A-hero.jpg in Klaviyo, image 416298457
 TRUST = p('30-day returns, also after the holidays &middot; 75-year warranty &middot; 100,000+ cooks', 13, 19, MUTED, '12px 0 0 0', 'center')
 
 # ---------- A: budget-tegels
