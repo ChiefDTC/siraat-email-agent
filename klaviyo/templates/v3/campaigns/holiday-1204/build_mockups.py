@@ -25,6 +25,7 @@ def kicker(t, align='left'):
     return f'<div style="font-family:{SANS};font-size:12px;letter-spacing:2px;font-weight:700;color:{RED};padding:0 0 10px 0;text-align:{align};">{t}</div>'
 def hero(src, href, alt):
     return f'<a href="{href}"><img src="{src}" width="600" alt="{alt}" style="display:block;width:100%;max-width:600px;height:auto;border:0;"></a>'
+HERO_A = 'A-hero.jpg'  # tekst in beeld; voor Klaviyo eerst uploaden en URL hier zetten
 TRUST = p('30-day returns, also after the holidays &middot; 75-year warranty &middot; 100,000+ cooks', 13, 19, MUTED, '12px 0 0 0', 'center')
 
 # ---------- A: budget-tegels
@@ -39,9 +40,8 @@ def tile(t, d, href, img, c):
 grid = '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">' + ''.join(
     '<tr>' + tile(*TIERS[i], f'tier{i+1}') + tile(*TIERS[i+1], f'tier{i+2}') + '</tr>' for i in (0, 2)) + '</table>'
 bodyA = (topbar('HOLIDAY SALE &middot; UP TO 72% OFF') +
-    row(hero(HERO, L(GUIDE, 'hero'), 'Siraat titanium pans ready for the holidays'), pad='0') +
-    row(kicker('THE HOLIDAY SEASON HAS STARTED', 'center') + h('A gift for every budget', 40, '0 0 14px 0', 'center') +
-        p(f'Hey {FIRST}, the holiday sale is on, with up to 72% off. Not everyone has the same budget this year, so we sorted our gift guide by price. Every gift on it comes with the same 75-year warranty.', 16, 25, INK, '0 0 6px 0', 'center'), pad='32px 40px 18px 40px') +
+    row(hero(HERO_A, L(GUIDE, 'hero'), 'The holiday season has started. A gift for every budget.'), pad='0') +
+    row(p(f'Hey {FIRST}, the holiday sale is on, with up to 72% off. Not everyone has the same budget this year, so we sorted our gift guide by price. Every gift on it comes with the same 75-year warranty.', 16, 25, INK, '0 0 6px 0', 'center'), pad='32px 40px 18px 40px') +
     row(grid, pad='0 34px 10px 34px') +
     row(btn('Shop the gift guide', L(GUIDE, 'cta')) + TRUST + p('', pad='0'), pad='14px 40px 18px 40px') +
     row(p('Not sure what they want? A digital gift card arrives instantly and never goes out of style. ' + a('Get a gift card', L('/products/e-gift-card', 'giftcard')) + '.', 15, 23, INK, '0 0 14px 0') + signoff(), pad='8px 40px 36px 40px'))
