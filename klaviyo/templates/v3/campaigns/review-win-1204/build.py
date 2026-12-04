@@ -49,7 +49,12 @@ bodyC = (topbar('ONE REVIEW &middot; ONE CHANCE TO WIN $2,047') +
         btn('Write my review', TP) + FINE, pad='32px 40px 20px 40px') +
     row(signoff(), pad='8px 40px 36px 40px'))
 
+# INT: zelfde als A, zonder dollarbedrag (INT-mails tonen geen $)
+bodyA_int = bodyA.replace('our full 12-piece titanium set, worth $2,047.', 'our full 12-piece titanium set. That is the whole kitchen.')
+assert bodyA_int != bodyA and '$' not in bodyA_int
+
 out = {'A-prijs-sterren': ('Win our 12-piece cookware set', 'Leave a review, any rating, and you are in the draw.', bodyA),
+       'A-prijs-sterren-int': ('Win our 12-piece cookware set', 'Leave a review, any rating, and you are in the draw.', bodyA_int),
        'B-brief-benjamin': ('A small favor (and a $2,047 thank-you)', 'Every review is a chance to win our 12-piece set.', bodyB),
        'C-kort-een-knop': ('One review. One chance at the whole kitchen.', 'Win our 12-piece titanium set, worth $2,047.', bodyC)}
 for k, (t, pre, body) in out.items():
