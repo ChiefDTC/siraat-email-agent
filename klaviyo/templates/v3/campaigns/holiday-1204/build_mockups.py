@@ -40,7 +40,7 @@ def tile(t, d, href, img, c):
 grid = '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">' + ''.join(
     '<tr>' + tile(*TIERS[i], f'tier{i+1}') + tile(*TIERS[i+1], f'tier{i+2}') + '</tr>' for i in (0, 2)) + '</table>'
 bodyA = (topbar('HOLIDAY SALE &middot; UP TO 72% OFF') +
-    row(hero(HERO_A, L(GUIDE, 'hero'), 'The holiday season has started. A gift for every budget.'), pad='0') +
+    '<tr><td bgcolor="#FFFFFF" style="padding:0;">' + hero(HERO_A, L(GUIDE, 'hero'), 'The holiday season has started. A gift for every budget.') + '</td></tr>\n' +
     row(p(f'Hey {FIRST}, the holiday sale is on, with up to 72% off. Not everyone has the same budget this year, so we sorted our gift guide by price. Every gift on it comes with the same 75-year warranty.', 16, 25, INK, '0 0 6px 0', 'center'), pad='32px 40px 18px 40px') +
     row(grid, pad='0 34px 10px 34px') +
     row(btn('Shop the gift guide', L(GUIDE, 'cta')) + TRUST + p('', pad='0'), pad='14px 40px 18px 40px') +
