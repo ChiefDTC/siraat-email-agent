@@ -806,3 +806,4 @@ Nieuwste bovenaan. Elke regel: datum, wat er gedaan is, wat het opleverde of wat
 - 2026-12-05 ~15:00 UTC: Bedankmail-test herschreven naar Floris' positieve tekst (20.000+ pannen ingepakt, deel verzonden, deel wacht op truck, tracking volgt automatisch); preview 'Good news: Update about your order'. Kaartje- en tracklinkregel eruit.
 - 2026-12-05 ~15:10 UTC: Bedankmail-test ondertekend door Benjamin, Founder, Siraat; afzender 'Benjamin from Siraat'.
 - 2026-12-05 ~15:20 UTC: Bedankmail-test: afsluiting 'Benjamin, and the team' met daaronder teamfoto magazijn (Shopify-bestand siraat-team-warehouse-group-photo.jpg, 480 breed). Template Wgz6aR bijgewerkt.
+- 2026-12-05 ~15:30 UTC: Bedankmail-test: combinatie van eerste en positieve versie (20.000+ pannen, deel onderweg, deel wacht op truck, tracking automatisch, Track your order naar /apps/parcelpanel, kaartje, reply-regel), afsluiting Benjamin and the team met teamfoto.
