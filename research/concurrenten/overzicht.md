@@ -1,4 +1,4 @@
-# Concurrenten-inbox: overzicht na dag 52 (stand 3 dec 2026, start van de feestdagensales, ca. 09:40 UTC)
+# Concurrenten-inbox: overzicht na dag 54 (stand 5 dec 2026, ca. 09:45 UTC)
 
 Bron: alle mails sinds 12 okt 00:00 UTC aan lolagroothuis+<code>-<scenario>@gmail.com, per regel in `tijdlijn.csv`. Acties uit `log-*.csv` (HexClad en Our Place b handmatig door Floris, geen log). Kortingscodes staan nergens uitgeschreven.
 
@@ -6,8 +6,8 @@ Bron: alle mails sinds 12 okt 00:00 UTC aan lolagroothuis+<code>-<scenario>@gmai
 
 | Merk | w | b | c | co | Totaal | Status inschrijving |
 |---|---|---|---|---|---|---|
-| HexClad | 9 | 49 | 47 | n.v.t. | 105 | w/b/c handmatig (Floris), co niet gedaan |
-| Our Place | 56 | 83 | 58 | 0 | 197 | alles gelukt; c pas om 11:18 in winkelwagen |
+| HexClad | 9 | 50 | 48 | n.v.t. | 107 | w/b/c handmatig (Floris), co niet gedaan |
+| Our Place | 58 | 85 | 60 | 0 | 203 | alles gelukt; c pas om 11:18 in winkelwagen |
 | Caraway | 9 (op hex-w) | 0 | 0 | 0 | 9 | w/b/c via footer "gelukt", maar geen enkele mail op cw-adressen; beide Caraway-mails kwamen op hex-w binnen |
 | Made In | 13 | 13 | 13 | 0 | 39 | w/b/c footer "Thanks! You've been subscribed", co gestopt (telefoon verplicht); eerste mail pas na 388 uur (campagne, geen welkom), daarna alleen campagnes tegelijk naar w, b en c |
 | Okura | 0 | 0 | 0 | 0 | 0 | w/b/c captcha, alleen co (checkout zonder betaling, opt-in aan) |
@@ -466,6 +466,17 @@ HexClad-tijden zijn benaderd met de eerste welkomstmail als actietijd; de echte 
 - Eigen mails van Siraat en overige mails op het hoofdadres niet meegeteld.
 - **4 nieuwe mails in de tijdlijn** (allemaal Our Place). Ideeen voor Siraat: 97 en 98 hieronder.
 
+## Dag 54 (5 dec, teaser midden in de sale)
+
+- **Our Place: "Our Gift of the Year" naar c en w op het vaste ritme.** op-c 13:15 UTC (1274,3 uur) en op-w 15:16 UTC (1276,4 uur), 7 en 9 uur na op-b. Inhoud gelijk, met de kerstdeadline 16 dec.
+- **Our Place: productteaser met een prikkelende onderwerpregel.** "NO GASLIGHTING" (preview "Evolutions in outdoor cooking, coming soon"), op-b 17:16 UTC (09:16 PT, 1278,4 uur), op-c 00:15 UTC (1285,3) en op-w 02:15 UTC (1287,4): geen sale-inhoud, alleen "For years, we've been working on a new way to cook outdoors... Pre-orders open on 12.08.26" en de knop "BE THE FIRST TO KNOW" naar een coming-soon-pagina. De onderwerpregel is een woordspeling (buitenkoken zonder gas) die pas na het openen klopt. De sale staat alleen nog in de onderbanner.
+- **Our Place: dubbele punten als nieuwe reden.** "Double Points With Our Biggest Sale ⭐" (preview "Get them while they're hot", op-b 08:15 UTC = 00:15 PT, 1293,4 uur): kop "Second Helpings", "earn double points with every order. Save now, save later." Geen product, prijs of code. op-c en op-w verwacht rond 15:15 en 17:15 UTC.
+- **HexClad: tweede Holiday Sale-mail.** "Ho, Ho, Holiday Sale ❤️💚" (preview "Including our bestselling sets!"), hex-b 21:01:26 en hex-c 21:01:55 UTC (13:01 PT, 1282,4 uur), 2 dagen na "NEW: The Holiday Sale": beeldmail met 12-PC Set, 12in Pan, Cocktail Shaker en Sweet Tooth Baking Kit, referral "Give a friend $100", geen percentage in de tekst. De afzenders zijn omgewisseld: hex-b nu via hello@, hex-c via info@.
+- **Okura op het hoofdadres (geen plus-tag), niet in de tijdlijn:** 5 dec 08:04 UTC "Last Chance Before Prices Reset" (preview "Cyber Week pricing ends soon."), één zin: "This is my last gentle reminder: tonight's the real deadline, and I'd hate for you to miss your chance at an Okura pan built to last 25 years." De platte-tekstversie bevat een lange beveiligingstekst met invulvelden ("[Insert Link Here]", "[Date of suspicious activity]"), een fout in de template die spamfilters en lezers kan afschrikken.
+- **Geen mail van Made In, Caraway, Plateful of Taima** op de plus-adressen.
+- Eigen mails van Siraat en overige mails op het hoofdadres niet meegeteld.
+- **8 nieuwe mails in de tijdlijn** (Our Place 6, HexClad 2). Ideeen voor Siraat: 99 en 100 hieronder.
+
 ## Korting: wanneer en hoe hoog
 
 - **Plateful** is het enige merk met een kortingscode: 10% in de abandoned checkout na 12,5 uur, 2 dagen geldig en al verrekend in de checkout-link (kortingscode aanwezig, niet uitgeschreven).
@@ -681,6 +692,9 @@ HexClad-tijden zijn benaderd met de eerste welkomstmail als actietijd; de echte 
 96. **Na BFCM eerlijk zeggen of de sale doorloopt, en flows tegelijk bijwerken.** Our Place noemt de Holiday Sale "continues" met dezelfde 68%, maar de titaniumflow toont dezelfde dag nog "Shop Black Friday" en EXTRA10; HexClad springt binnen 27 uur van "ends today" naar "NEW: The Holiday Sale". Siraat kan na BFCM in één zin uitleggen wat er na de sale geldt (normale prijs, of een klein en echt voordeel tot een vaste datum) en op dezelfde dag alle flowblokken met BFCM-codes en -banners vervangen, zodat een abonnee nooit twee verschillende aanbiedingen tegelijk ziet.
 97. **Een laatste besteldag voor Kerstmis, met een echte datum.** Our Place is het eerste merk met "Order by December 16 to get it in time for Christmas." als vaste banner in een cadeaumail. Siraat kan dezelfde regel in de header van de decembermails zetten, op basis van de echte levertijd per land (US en INTL apart), en een week voor die datum één korte brief van Benjamin sturen met alleen de deadline en de 30 dagen retour. Geen datum noemen die het magazijn niet haalt. [VRAAG FLORIS: wat is de laatste besteldag voor Kerstmis in de US en voor INTL?]
 98. **"Ingredients: Titanium. That's it." als blok over het materiaal.** Okura zet de pan neer als voedingswaarde-etiket ("Serving size: 1 pan. Research required: 0 minutes"). Siraat kan een vergelijkbaar, eigen blok maken in de vaste opmaak: wat er in een Siraat-pan zit (titanium, geen coating) en wat niet, met de 75 jaar garantie als laatste regel. Het idee is kort en scanbaar; de vorm moet eigen zijn en niet het etiket van Okura nadoen.
+
+99. **Een aankondiging van iets nieuws los van de sale.** Our Place stuurt midden in de Holiday Sale een mail zonder enige korting, alleen "coming soon" en een pre-orderdatum, met een onderwerpregel die nieuwsgierig maakt. Siraat kan bij een echte nieuwe pan of maat één korte teaser van Benjamin sturen met de echte datum en een wachtlijstknop, zonder sale-banner erin, zodat de mail opvalt tussen de kortingsmails. Onderwerp prikkelend maar eerlijk: het moet na het openen kloppen met de inhoud.
+100. **Platte-tekstversie altijd nalezen.** Okura stuurt een html-mail van één zin met een platte-tekstversie vol sjabloontekst over accountbeveiliging en lege velden. Siraat kan bij elke nieuwe template in Klaviyo de platte-tekstversie controleren (die wordt door sommige filters en apparaten gelezen), zodat daar alleen de echte boodschap, de afmeldlink en het adres staan.
 
 ## Open punten
 
